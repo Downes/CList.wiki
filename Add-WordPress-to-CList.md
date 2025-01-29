@@ -13,6 +13,7 @@ w - write posts
    - enter text for 'new application password name' (eg. 'CList')
    - then click 'Add new application password'
    - copy the password and save - you will not be able to retrieve it
+           More information: https://rudrastyh.com/wordpress/rest-api-create-post.html 
 
 2. Create the WordPress account on CList
    - in the left pane, click 'Accounts'
