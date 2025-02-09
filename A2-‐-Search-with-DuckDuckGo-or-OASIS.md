@@ -12,6 +12,8 @@ CList includes two search services that do not require a login or third party ac
 - type a search term or phrase in the search box
 - click on your search engine of choice
 
+All other search engines work the same way; when you add a search account, it appears as another search engine you can click on.
+
 ## How to Use Search Results
 
 Search results will appear in the read pane. Click the icon below the search result to view in a new window. Click on the arrow right of the search result to load the result into the editing window. Note that text may be copied or dragged from the new window to the editor as well.
