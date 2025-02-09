@@ -4,6 +4,7 @@ CList users keep track of their services using an **identity server**. Right now
 
 ## Create an Account
 
+- Go to any PLE site, eg. https://ple.mooc.ca
 - Click the 'Login' button in the upper left side
 - In the login window, click 'Register here'
 - Enter a user name and a password and click 'Sign up'
