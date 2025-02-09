@@ -1,6 +1,6 @@
 ## What Is It?
 
-Mastodon is service offering federated social networking. [Read more here.](https://joinmastodon.org/). To use Mastodon in CList, first create a Mastodon account on the instance of your choice (for example [https://mastodon.social](https://mastodon.social).
+Mastodon is service offering federated social networking. [Read more here.](https://joinmastodon.org/). To use Mastodon in CList, first create a Mastodon account on the instance of your choice (for example [https://mastodon.social](https://mastodon.social)).
 
 Once you have an account, to use Mastodon in CLIst you need to create an access token in Mastodon, then register that access token in CList. Here's how:
 
