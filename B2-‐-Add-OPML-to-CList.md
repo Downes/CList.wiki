@@ -14,11 +14,11 @@ OPML (Outline Processor Markup Language) is format for listing a collection of R
 
   + Account Title: call it whatever you want - you will see this title on buttons in your interface 
 
--- Username: enter the OPML URL, for example, https://cogdogblog.com/stuff/podcasts/cogdog.opml
+  + Username: enter the OPML URL, for example, https://cogdogblog.com/stuff/podcasts/cogdog.opml
+  
+  + Permissions: enter 'r' (for read).
 
--- Permissions: enter 'r' (for read).
-
--- Access code: enter the URL of the OPML2JSON service, specifically, https://opml2json.downes.ca/
+  + Access code: enter the URL of the OPML2JSON service, specifically, https://opml2json.downes.ca/
 
 - Click 'Add Account'
 
