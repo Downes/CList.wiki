@@ -46,6 +46,6 @@ Under each status is a set of icons allowing you to perform specific actions wit
 - View original post - view the post in a new window from its original location
 
 
-CList actions
+## CList actions
 
 - Load - to the right of the status is an 'arrow' icon that loads the content of the status to the current editor and adds it to the list of references
