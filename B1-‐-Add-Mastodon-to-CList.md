@@ -13,10 +13,14 @@ Once you have an account, to use Mastodon in CLIst you need to create an access 
 - On the 'Your applications' page that appears, click on 'New Application'
 
 - Fill in the following values in the form:
-   -- Application Name: Clist (or whatever you want)
-   -- Application website: the URL of your CList instance, for example, https://ple.mooc.ca
-   -- Redirect URI: the same URL, plus redirect.html, for example, https://ple.mooc.ca/redirect.html
-   -- Scopes: select 'read', 'write' and 'follow'
+
+  + Application Name: Clist (or whatever you want)
+   
+  + Application website: the URL of your CList instance, for example, https://ple.mooc.ca
+   
+  + Redirect URI: the same URL, plus redirect.html, for example, https://ple.mooc.ca/redirect.html
+   
+  + Scopes: select 'read', 'write' and 'follow'
 
 - Click 'Submit'. You will see your application on the 'Your applications' page
 
@@ -31,10 +35,14 @@ Once you have an account, to use Mastodon in CLIst you need to create an access 
 - Click 'Accounts' to open the account manager
 
 - Select 'Mastodon' under the heading 'Instance Type'. Values will appear in the fields below. These are sample values only. You need to fill them in.
-   -- Account Title: call it whatever you want - you will see this title on buttons in your interface
-   -- Username: enter your _Mastodon_ username and instance in the form 'username'@'instance.social'
-   -- Permissions: enter 'rw' (for read and write). If you want to specify a maximum post length, add that in characters: for example: 'rw300' for a 300 character limit.
-   -- Access code: enter the access code you copied at the end of the previous step.
+   
+  + Account Title: call it whatever you want - you will see this title on buttons in your interface
+   
+  + Username: enter your _Mastodon_ username and instance in the form 'username'@'instance.social'
+   
+  + Permissions: enter 'rw' (for read and write). If you want to specify a maximum post length, add that in characters: for example: 'rw300' for a 300 character limit.
+   
+  + Access code: enter the access code you copied at the end of the previous step.
 
 - Click 'Add Account'
 
