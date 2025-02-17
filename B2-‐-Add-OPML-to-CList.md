@@ -1,8 +1,8 @@
 ## What Is It?
 
-OPML (Outline Processor Markup Language) is format for listing a collection of RSS feeds. In turn, RSS (Rich Site Summary) is a list of articles posted on a blog, news website, or podcast. Hence, adding OPML to CList allows you to read the updated contents from a collection of blogs, news websites, or podcasts.  [Read more here.](https://opml.org/). CList uses an intermediary service called OPML2JSON to collect these contents from their respective websites. 
+OPML (Outline Processor Markup Language) is format for listing a collection of RSS feeds. In turn, RSS (Rich Site Summary) is a list of articles posted on a blog, news website, or podcast. Hence, adding OPML to CList allows you to read the updated contents from a collection of blogs, news websites, or podcasts.  [Read more here](https://opml.org/). CList uses an intermediary service called OPML2JSON to collect these contents from their respective websites. 
 
-![RSS to OPML to CList](https://imgur.com/a/F8aSeya)
+![RSS to OPML to CList](https://i.imgur.com/I1b66ZQ.png)
 
 ## Register the access token on CList
 
