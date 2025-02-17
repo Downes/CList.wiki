@@ -12,7 +12,7 @@ OPML (Outline Processor Markup Language) is format for listing a collection of R
 
 - Select 'OPML' under the heading 'Instance Type'. Values will appear in the fields below. These are sample values only. You need to fill them in. 
 
-- - Account Title: call it whatever you want - you will see this title on buttons in your interface 
+  + Account Title: call it whatever you want - you will see this title on buttons in your interface 
 
 -- Username: enter the OPML URL, for example, https://cogdogblog.com/stuff/podcasts/cogdog.opml
 
