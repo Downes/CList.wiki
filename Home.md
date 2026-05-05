@@ -2,10 +2,9 @@ Welcome to the CList wiki!
 
 Where to use CList:
 
-There are two open CList instances:
+There is one open CList instances:
 
-  - https://www.downes.ca/CList
-  - https://ple.mooc.ca
+  - https://clist.mooc.ca
 
 It doesn't matter which one you choose. All your data is stored in your own personal database accessible from any CList instance.
 
