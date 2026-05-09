@@ -77,3 +77,5 @@ Under each status is a set of icons allowing you to perform specific actions wit
 ## CList actions
 
 - Load - to the right of the status is an 'arrow' icon that loads the content of the status to the current editor and adds it to the list of references
+
+- Chat - loads the content of the status into the chat interface and starts a new chat
