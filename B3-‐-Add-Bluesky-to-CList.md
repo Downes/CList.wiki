@@ -21,7 +21,7 @@ Once you have an account, to use Mastodon in CLIst you need to provide your Blue
 
 - Click 'Add Account'
 
-Note: you may be hesitant to enter your Bluesky password. That's reasonable. But that's how Bluesky's API works for now. You might want to create an alternative Bluesky account for testing. Your account data on CList is encrypted, and protected with a seed value that is unique to your account. You can also self-host the identity server so yiur account information never leaves your control.
+Note: you may be hesitant to enter your Bluesky password. That's reasonable. But that's how Bluesky's API works for now. You might want to create an alternative Bluesky account for testing. Your account data on CList is encrypted, and protected by your password. You can also self-host an Account Server so your account information never leaves your control.
 
 ## What Happens
 

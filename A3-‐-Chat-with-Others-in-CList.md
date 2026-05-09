@@ -19,7 +19,7 @@ In multi-party discussions, one person creates a discussion, and then other peop
 
 Once connected, type your message in the space at the bottom of the chat pane and click 'Send'. Your message will be visible to everyone on the discussion. 
 
-How this works: when a discussion is created, it is 'advertised' on a discussion list hosted on your identity server. Other people on the same server can see the list of available discussions by clicking 'Join'.
+How this works: when a discussion is created, it is 'advertised' on a discussion list hosted on your Account Server. Other people on the same server can see the list of available discussions by clicking 'Join'.
 
 ## Advanced P2P
 

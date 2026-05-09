@@ -16,9 +16,9 @@ Once you have an account, to use Mastodon in CLIst you need to create an access 
 
   + Application Name: Clist (or whatever you want)
    
-  + Application website: the URL of your CList instance, for example, https://ple.mooc.ca
+  + Application website: the URL of your CList instance, for example, https://clist.mooc.ca
    
-  + Redirect URI: the same URL, plus redirect.html, for example, https://ple.mooc.ca/redirect.html
+  + Redirect URI: the same URL, plus redirect.html, for example, https://clist.mooc.ca/redirect.html
    
   + Scopes: select 'read', 'write' and 'follow'
 
