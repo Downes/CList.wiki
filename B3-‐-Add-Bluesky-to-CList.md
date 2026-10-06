@@ -1,7 +1,14 @@
 ## What Is It?
 Bluesky is a social network service that may in the future be federated. [Read more here.](https://bsky.social/about). To use Bluesky in CList, first create a Bluesky account (here: [https://bsky.app/](https://bsky.app/)).
 
-Once you have an account, to use Mastodon in CLIst you need to provide your Bluesky account URL and password. Here's how:
+Once you have an account, to use Bluesky in CList you need to provide your Bluesky username and an App Password. Here's how:
+
+## Create an App Password
+
+Do not use your main Bluesky password in CList. Create an App Password instead, which can be revoked without changing your main password:
+
+- In Bluesky, open Settings, then Privacy and Security, then App Passwords
+- Create a new App Password, give it a name such as "CList", and copy the password it shows you
 
 ## Register your Bluesky account on CList
 
@@ -9,19 +16,21 @@ Once you have an account, to use Mastodon in CLIst you need to provide your Blue
 
 - Click 'Accounts' to open the account manager
 
-- Select 'Bluesky' under the heading 'Instance Type'. Values will appear in the fields below. These are sample values only. You need to fill them in.
-   
-  + Account Title: call it whatever you want - you will see this title on buttons in your interface
-   
+- Pick an account type to add: select 'Bluesky'. Fields will appear below it.
+
+  + Title: call it whatever you want - you will see this title on buttons in your interface
+
   + Username: enter your _Bluesky_ username in the form 'username.bsky.social'
-   
-  + Permissions: enter 'rw' (for read and write). If you want to specify a maximum post length, add that in characters: for example: 'rw300' for a 300 character limit.
-   
-  + Password: enter your Bluesky password.
+
+  + App Password: paste the App Password you created above
+
+  + Permissions: enter 'rw' (for read and write)
+
+  + Maximum Length: the maximum post length in characters (the default is 300)
 
 - Click 'Add Account'
 
-Note: you may be hesitant to enter your Bluesky password. That's reasonable. But that's how Bluesky's API works for now. You might want to create an alternative Bluesky account for testing. Your account data on CList is encrypted, and protected by your password. You can also self-host an Account Server so your account information never leaves your control.
+Note: your account data on CList is encrypted, and protected by your CList password. CList sends your App Password only to your Bluesky server to sign in. You can also self-host an Account Server so your account information never leaves your control. CList works with any AT Protocol server, not only bsky.social.
 
 ## What Happens
 
@@ -37,9 +46,11 @@ When you click on your Bluesky feed, a series of buttons will appear in the read
 
 - Timeline - display the main Bluesky feed
 
+- Notifications - display your Bluesky notifications
+
 - Favorites - your list of favorites
 
-- Pinned - select one of yur pinned lists from the left sidebar
+- Pinned - select one of your pinned lists from the left sidebar
 
 - Recommended - select from the list of recommended lists in the left sidebar
 
@@ -53,15 +64,14 @@ Under each status is a set of icons allowing you to perform specific actions wit
 
 - Reply
 
-- Favourite
+- Like
 
-- Reblog
+- Repost
 
-- Thread the status belongs to
+- View thread - the thread the status belongs to
 
-- View original post
+- Open in browser - view the original post
 
 ## CList actions
-
 - Load - to the right of the status is an 'arrow' icon that loads the content of the status to the current editor and adds it to the list of references
  
