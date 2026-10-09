@@ -16,11 +16,13 @@ Once you have an account, adding it to CList takes just a few steps — CList ha
 
 - Enter your Mastodon username in the form `you@instance.social` (for example, `downes@mastodon.social`)
 
-- Click 'Authorize with Mastodon'. CList will contact your Mastodon instance and ask you to approve the connection.
+- Click 'Authorize with Mastodon'. Your browser will leave CList and go to your Mastodon instance's own authorization page — this can look like a new window or tab opened, but it's the same authorization step either way.
 
 - On the Mastodon page that opens, click 'Authorize'
 
-- You will be returned to CList with your Mastodon account connected
+- Your browser returns to CList automatically, and your Mastodon account appears in the Accounts panel
+
+- If clicking your new Mastodon account doesn't bring up the reading interface right away, click a different account and then click back on Mastodon (or reload CList) — this refreshes the account list so the new account is picked up
 
 ## Adjusting Account Settings
 
